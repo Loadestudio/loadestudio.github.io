@@ -1,0 +1,18 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.loadestudio.tropa_infinita",
+      "sha256_cert_fingerprints": [
+        "F3:FE:32:F9:16:0D:34:CB:E1:30:60:52:83:2C:14:7C:B4:0F:3D:5A:E3:32:57:0E:0B:C3:26:34:93:6D:69:FA",
+        "F9:E7:60:58:FC:A1:6A:B5:55:79:45:F7:22:86:F9:61:1B:76:49:94:F7:C4:B4:22:AB:15:4B:CE:00:05:1A:F3",
+        "54:EC:FB:9F:7C:A0:2E:B6:40:2E:2E:6D:97:3D:31:7A:B6:3D:6C:5A:7F:F5:CB:C2:BF:39:92:6F:E1:4F:12:2E",
+        "5F:8E:63:2F:7E:E7:32:34:02:1B:29:2B:2B:BF:83:0E:CA:43:DA:A4:61:D9:19:F6:95:F2:95:85:04:F9:FA:31"
+      ]
+    }
+  }
+]
